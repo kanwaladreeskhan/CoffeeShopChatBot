@@ -1,0 +1,7 @@
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\bin\Debug\CoffeeServer.exe.config
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\bin\Debug\CoffeeServer.exe
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\bin\Debug\CoffeeServer.pdb
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\obj\Debug\CoffeeServer.csproj.AssemblyReference.cache
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\obj\Debug\CoffeeServer.csproj.CoreCompileInputs.cache
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\obj\Debug\CoffeeServer.exe
+E:\BSE-5B\SC Lab\CoffeeShopChatbot\CoffeeServer\obj\Debug\CoffeeServer.pdb
